@@ -1,0 +1,7 @@
+# What the tool produces on each run
+reports/*.log
+reports/*.md
+
+# Python
+__pycache__/
+*.py[cod]
