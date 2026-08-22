@@ -1,6 +1,6 @@
-# What the tool produces on each run
-reports/*.log
-reports/*.md
+# What the tool produces on each run (the folder and its README do stay)
+reports/*
+!reports/README.md
 
 # Python
 __pycache__/
